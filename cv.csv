@@ -1,0 +1,13 @@
+,model,target,best_R2_CV,best_params,mean_fit_time,std_fit_time
+0,Linear Regression,alms,0.9057876803682581,{'model__fit_intercept': True},0.017836046218872068,0.004954746510329245
+1,Linear Regression,registers,0.9109806820409215,{'model__fit_intercept': True},0.018039512634277343,0.00422472030885168
+2,Linear Regression,memory_bits,0.9106573049777905,{'model__fit_intercept': True},0.012959671020507813,0.0010990651464094674
+3,Ridge,alms,0.9057878165021082,{'model__alpha': 1.0},0.008737723032633463,0.0010330461076215566
+4,Ridge,registers,0.910980851553863,{'model__alpha': 1.0},0.008933369318644207,0.0009218665244758385
+5,Ridge,memory_bits,0.9106589348410292,{'model__alpha': 10.0},0.009013605117797852,0.0011012320447299979
+6,Random Forest,alms,0.9923603691464725,"{'model__max_depth': 20, 'model__min_samples_split': 5, 'model__n_estimators': 500}",20.283985471725465,1.3682209779311347
+7,Random Forest,registers,0.9992805911376876,"{'model__max_depth': 20, 'model__min_samples_split': 2, 'model__n_estimators': 500}",20.548792425791422,1.437199567657038
+8,Random Forest,memory_bits,0.9999908546974762,"{'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 500}",15.808226256900364,0.9853705634024854
+9,Gradient Boosting,alms,0.994247821684531,"{'model__learning_rate': 0.1, 'model__max_depth': 7, 'model__n_estimators': 300, 'model__subsample': 0.9}",9.441370428050007,1.2937814070709162
+10,Gradient Boosting,registers,0.9994856531823698,"{'model__learning_rate': 0.1, 'model__max_depth': 7, 'model__n_estimators': 300, 'model__subsample': 0.8}",9.837460506403888,1.3115679843667967
+11,Gradient Boosting,memory_bits,0.9999972403756006,"{'model__learning_rate': 0.1, 'model__max_depth': 7, 'model__n_estimators': 300, 'model__subsample': 0.9}",9.402990682919821,1.2417430702213763
